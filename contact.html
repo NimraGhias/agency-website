@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — NeuraForge</title>
+  <meta name="description" content="Get in touch with NeuraForge. Let's discuss your project and explore how we can build intelligent software together.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%236366f1'/%3E%3Ctext x='18' y='26' text-anchor='middle' fill='white' font-size='20' font-weight='bold' font-family='Inter'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <div class="noise-overlay"></div>
+  <div class="scroll-progress"><div class="scroll-progress-bar"></div></div>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">N</div>
+        <span>NeuraForge</span>
+      </a>
+      <div class="nav-middle">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-end">
+        <a href="contact.html" class="btn btn-primary" style="padding:12px 28px;font-size:0.85rem">Start a Project</a>
+        <button class="nav-hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top:calc(var(--nav-height) + 80px);padding-bottom:0">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h1 class="section-title">Let's Build Something Great</h1>
+        <p class="section-subtitle">Have a project in mind? We're ready when you are. Fill out the form and our team will reach out within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-info-header">
+            <h3>Get in Touch</h3>
+            <p>Whether you have a detailed brief or just a spark of an idea, we're here to help you explore the possibilities. Reach out and let's start a conversation.</p>
+          </div>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="icon">✉</div>
+              <div>
+                <h4>Email</h4>
+                <p>hello@neuraforge.io</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="icon">⌂</div>
+              <div>
+                <h4>Phone</h4>
+                <p>+1 (234) 567-8900</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="icon">◉</div>
+              <div>
+                <h4>Office</h4>
+                <p>548 Market St, San Francisco, CA 94104</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="icon">◷</div>
+              <div>
+                <h4>Hours</h4>
+                <p>Mon–Fri, 9:00 AM – 6:00 PM PST</p>
+              </div>
+            </div>
+          </div>
+          <h4 style="margin-bottom:16px;font-size:0.9rem;font-weight:600">Follow Us</h4>
+          <div class="contact-socials">
+            <a href="#" aria-label="GitHub">⌂</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Dribbble">⚽</a>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" placeholder="Alex Johnson" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="alex@company.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" name="company" placeholder="Acme Inc. (optional)">
+              </div>
+              <div class="form-group">
+                <label for="service">Service Interested In</label>
+                <select id="service" name="service">
+                  <option value="">Select a service...</option>
+                  <option value="software">Custom Software Development</option>
+                  <option value="ai">AI & Machine Learning</option>
+                  <option value="cloud">Cloud & DevOps</option>
+                  <option value="mobile">Mobile App Development</option>
+                  <option value="design">UI/UX Design</option>
+                  <option value="transformation">Digital Transformation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="budget">Budget Range</label>
+                <select id="budget" name="budget">
+                  <option value="">Select a range...</option>
+                  <option value="10-25k">$10,000 – $25,000</option>
+                  <option value="25-50k">$25,000 – $50,000</option>
+                  <option value="50-100k">$50,000 – $100,000</option>
+                  <option value="100k+">$100,000+</option>
+                  <option value="not-sure">Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Project Description</label>
+                <textarea id="message" name="message" placeholder="Tell us about your project, goals, timeline, and any specific requirements..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit">
+                Send Message
+                <span class="icon-arrow">→</span>
+              </button>
+            </form>
+            <div class="form-success" id="formSuccess">
+              <div class="icon">✓</div>
+              <h3>Message Sent!</h3>
+              <p>Thank you for reaching out. Our team will review your message and get back to you within 24 hours. We're excited to learn about your project.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon">N</div>
+            <span>NeuraForge</span>
+          </a>
+          <p>Building intelligent software that empowers businesses to thrive in the digital age. Engineering the future, one project at a time.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="services.html">Custom Software</a>
+          <a href="services.html">AI & ML</a>
+          <a href="services.html">Cloud & DevOps</a>
+          <a href="services.html">UI/UX Design</a>
+          <a href="services.html">Mobile Apps</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@neuraforge.io">hello@neuraforge.io</a>
+          <a href="tel:+12345678900">+1 (234) 567-8900</a>
+          <a href="contact.html">San Francisco, CA</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NeuraForge. All rights reserved.</span>
+        <span>Designed &amp; Built with precision</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — NeuraForge</title>
+  <meta name="description" content="Explore NeuraForge's portfolio of AI and software development projects. Real results for real businesses.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%236366f1'/%3E%3Ctext x='18' y='26' text-anchor='middle' fill='white' font-size='20' font-weight='bold' font-family='Inter'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <div class="noise-overlay"></div>
+  <div class="scroll-progress"><div class="scroll-progress-bar"></div></div>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">N</div>
+        <span>NeuraForge</span>
+      </a>
+      <div class="nav-middle">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Work</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-end">
+        <a href="contact.html" class="btn btn-primary" style="padding:12px 28px;font-size:0.85rem">Start a Project</a>
+        <button class="nav-hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top:calc(var(--nav-height) + 80px);padding-bottom:0">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h1 class="section-title">Selected Case Studies</h1>
+        <p class="section-subtitle">Real projects, real results. Each engagement is a partnership — here are some of the outcomes we're most proud of.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="portfolio-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ai">AI & ML</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="cloud">Cloud & DevOps</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item reveal" data-category="ai">
+          <div class="portfolio-item-bg">🤖</div>
+          <div class="portfolio-overlay">
+            <span class="category">AI & ML</span>
+            <h3>Finova Intelligent Assistant</h3>
+            <p>LLM-powered financial advisor chatbot handling 70% of inquiries autonomously. 45% reduction in support costs, 4.8/5 user rating.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal reveal-delay-1" data-category="web">
+          <div class="portfolio-item-bg">📊</div>
+          <div class="portfolio-overlay">
+            <span class="category">Web Application</span>
+            <h3>Helix Health Platform</h3>
+            <p>Full-stack telehealth platform connecting 10,000+ patients with providers. Real-time video, EMR integration, and 99.9% uptime.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal reveal-delay-2" data-category="mobile">
+          <div class="portfolio-item-bg">📱</div>
+          <div class="portfolio-overlay">
+            <span class="category">Mobile App</span>
+            <h3>ZenPay Wallet</h3>
+            <p>Cross-platform payments app with biometric auth, P2P transfers, and real-time processing. 500K+ downloads in first quarter.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="cloud">
+          <div class="portfolio-item-bg">☁️</div>
+          <div class="portfolio-overlay">
+            <span class="category">Cloud & DevOps</span>
+            <h3>DataStream Pipeline</h3>
+            <p>Real-time data processing infrastructure on AWS handling 5M+ events/day. 99.99% uptime, sub-100ms latency at peak.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal reveal-delay-1" data-category="ai">
+          <div class="portfolio-item-bg">👁️</div>
+          <div class="portfolio-overlay">
+            <span class="category">Computer Vision</span>
+            <h3>RetailAI Analytics</h3>
+            <p>Computer vision for retail analytics — foot traffic, shelf monitoring, inventory tracking. 95% accuracy, 3x ROI in 6 months.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal reveal-delay-2" data-category="web">
+          <div class="portfolio-item-bg">🏗️</div>
+          <div class="portfolio-overlay">
+            <span class="category">Web Platform</span>
+            <h3>BuildPro Construction Suite</h3>
+            <p>Enterprise project management platform serving 200+ general contractors. 40% improvement in project delivery times.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal" data-category="mobile">
+          <div class="portfolio-item-bg">🏃</div>
+          <div class="portfolio-overlay">
+            <span class="category">Mobile App</span>
+            <h3>FitSync Training</h3>
+            <p>AI-powered fitness coaching with personalized plans and computer vision form analysis. 4.9 stars, 200K active users.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal reveal-delay-1" data-category="ai">
+          <div class="portfolio-item-bg">📝</div>
+          <div class="portfolio-overlay">
+            <span class="category">AI & ML</span>
+            <h3>LegalDoc Analyzer</h3>
+            <p>NLP-based contract review automation reducing document processing time by 80%. Used by 3 of the top 10 law firms.</p>
+          </div>
+        </div>
+        <div class="portfolio-item reveal reveal-delay-2" data-category="cloud">
+          <div class="portfolio-item-bg">🔒</div>
+          <div class="portfolio-overlay">
+            <span class="category">Cloud & Security</span>
+            <h3>SecureVault Identity</h3>
+            <p>Zero-trust identity platform with SSO, MFA, and automated compliance. SOC 2 certified, serving 50+ enterprise clients.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">By the Numbers</span>
+        <h2 class="section-title">Our Impact</h2>
+        <p class="section-subtitle">Quantifiable results that demonstrate the value we bring to every engagement.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+        <div class="value-item reveal" style="padding:36px 20px">
+          <div class="hero-stat-value">150+</div>
+          <h4 style="margin-top:10px;font-size:0.9rem;color:var(--text-secondary);font-weight:500">Projects Completed</h4>
+        </div>
+        <div class="value-item reveal reveal-delay-1" style="padding:36px 20px">
+          <div class="hero-stat-value">40+</div>
+          <h4 style="margin-top:10px;font-size:0.9rem;color:var(--text-secondary);font-weight:500">Clients Served</h4>
+        </div>
+        <div class="value-item reveal reveal-delay-2" style="padding:36px 20px">
+          <div class="hero-stat-value">3.2x</div>
+          <h4 style="margin-top:10px;font-size:0.9rem;color:var(--text-secondary);font-weight:500">Avg. Revenue Impact</h4>
+        </div>
+        <div class="value-item reveal reveal-delay-3" style="padding:36px 20px">
+          <div class="hero-stat-value">99.9%</div>
+          <h4 style="margin-top:10px;font-size:0.9rem;color:var(--text-secondary);font-weight:500">Uptime Delivered</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2>Want Results Like These?</h2>
+        <p>Let's build something remarkable together. Your next success story starts with a conversation.</p>
+        <div class="btn-group" style="justify-content:center">
+          <a href="contact.html" class="btn btn-primary">
+            Start Your Project
+            <span class="icon-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon">N</div>
+            <span>NeuraForge</span>
+          </a>
+          <p>Building intelligent software that empowers businesses to thrive in the digital age. Engineering the future, one project at a time.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="services.html">Custom Software</a>
+          <a href="services.html">AI & ML</a>
+          <a href="services.html">Cloud & DevOps</a>
+          <a href="services.html">UI/UX Design</a>
+          <a href="services.html">Mobile Apps</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:hello@neuraforge.io">hello@neuraforge.io</a>
+          <a href="tel:+12345678900">+1 (234) 567-8900</a>
+          <a href="contact.html">San Francisco, CA</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NeuraForge. All rights reserved.</span>
+        <span>Designed &amp; Built with precision</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
